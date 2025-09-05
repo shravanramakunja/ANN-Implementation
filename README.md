@@ -13,7 +13,7 @@ The application provides an interactive user interface where you can input vario
 -   **Deep Learning Model**: Utilizes a pre-trained TensorFlow/Keras model for accurate predictions.
 -   **Data Preprocessing**: Includes pre-fitted encoders and scalers to process user input for the model.
 
-## 📂 Project Structure
+##  Project Structure
 
 The project is organized as follows:
 
